@@ -552,7 +552,7 @@ def generate_pdf_report(scan_data: dict) -> bytes:
     credit_data = [
         [
             Paragraph(
-                f"<para align=left><b>Developed by CSE and IT Students &ndash; S7</b><br/>"
+                f"<para align=left><b>TRINETHRA Cyber Protection System</b><br/>"
                 f"<font size=7 color='#7A263A'>Ancient Vision. Intelligent Protection. A Safer Digital Tomorrow.</font></para>",
                 body_style,
             ),

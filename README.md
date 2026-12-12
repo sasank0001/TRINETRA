@@ -1,7 +1,6 @@
 # TRINETRA – Intelligent Phishing URL Detection & Cyber Protection System
 
-> **Tagline:** *Intelligent Protection Against Digital Threats*  
-> **Academic Credit:** *Developed by CSE and IT Students – S7*
+> **Tagline:** *Intelligent Protection Against Digital Threats*
 
 TRINETRA is an industry-grade AI/ML-powered phishing URL detection and cybersecurity defense application. It inspects submitted URLs at a granular lexical level, extracts 41 structural indicators, passes them through a high-accuracy Random Forest ensemble classifier, and delivers explainable risk verdicts without ever connecting to or executing code from the destination server.
 
@@ -127,5 +126,4 @@ http://127.0.0.1:5000
 ## 🎓 Academic Attribution
 
 **TRINETRA – Intelligent Phishing URL Detection and Cyber Protection System**  
-*Final Year Major Project*  
-**Developed by CSE and IT Students – S7**
+*Ancient Vision. Intelligent Protection. A Safer Digital Tomorrow.*

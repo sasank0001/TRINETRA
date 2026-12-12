@@ -48,8 +48,9 @@ with app.test_client() as client:
     # 7. Test About Page
     res = client.get('/about')
     assert res.status_code == 200, f'About page failed: {res.status_code}'
-    assert b'Developed by CSE and IT Students' in res.data
-    print('[+] About page (200 OK - Student credits verified)')
+    assert b'Ancient Vision. Intelligent Protection.' in res.data
+    assert b'Developed by CSE and IT Students' not in res.data
+    print('[+] About page (200 OK)')
 
     # 8. Test Input Validation
     res = client.post('/api/scan', json={'url': 'javascript:alert(1)'})
